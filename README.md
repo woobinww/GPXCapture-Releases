@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/woobinww/GPXCapture-Releases/releases/download/v1.0.1/GPXCapture-1.0.1-2.apk">Android용 APK 다운로드 · v1.0.1</a></strong>
-  &nbsp; · &nbsp; <a href="https://github.com/woobinww/GPXCapture-Releases/releases/tag/v1.0.1">변경 사항과 체크섬</a>
+  <strong><a href="https://github.com/woobinww/GPXCapture-Releases/releases/download/v1.1.0/GPXCapture-1.1.0-3.apk">Android용 APK 다운로드 · v1.1.0</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/woobinww/GPXCapture-Releases/releases/tag/v1.1.0">변경 사항과 체크섬</a>
 </p>
 
 <p align="center">Android 9 이상 · Google Play 서비스 필요 · 로그인 없이 사용</p>
@@ -26,12 +26,20 @@
 
 ## 설치하기
 
-1. 휴대전화에서 위 **APK 다운로드**를 누르세요. 릴리스의 Assets에서 직접 찾을 때는 `GPXCapture-1.0.1-2.apk`를 선택하세요.
+1. 휴대전화에서 위 **APK 다운로드**를 누르세요. 릴리스의 Assets에서 직접 찾을 때는 `GPXCapture-1.1.0-3.apk`를 선택하세요.
 2. 다운로드한 APK를 열고 설치하세요. 기기에서 설치 권한을 요청하면 사용하는 브라우저나 파일 관리자의 설정을 확인하세요.
 3. 앱을 열고 **기록 시작**을 누르세요. 권한 요청이 나타나면 **정확한 위치**를 **앱 사용 중에만 허용**하세요. 알림을 허용하면 화면이 꺼진 동안에도 알림창에서 기록 상태를 확인할 수 있습니다.
 
-> **업데이트 전 확인**
-> 정식 서명된 1.0을 사용 중이라면 앱을 유지한 채 1.0.1을 설치하세요. 개발용 Debug 버전은 서명이 달라 덮어쓸 수 없습니다. 앱을 삭제하면 내부 기록과 설정도 사라집니다. 필요한 기록부터 GPX로 저장하세요. GPX에는 원본 전체와 설정이 포함되지 않습니다.
+## 기존 앱 업데이트하기
+
+**1.0 또는 1.0.1 사용자**는 진행 중인 촬영 기록을 종료하고 위 APK를 직접 열어 **업데이트**를 선택하세요. 기존 정식 앱을 삭제하면 내부 기록과 설정이 사라집니다. 서명이 다른 개발용 앱에는 덮어 설치할 수 없습니다. 중요한 기록은 미리 GPX로 저장하세요. GPX에는 원본 전체와 설정이 포함되지 않습니다.
+
+**1.1.0부터** 다음 버전이 나오면 앱 안에서 확인할 수 있습니다.
+
+1. **설정 → 앱 업데이트 → 업데이트 확인**을 누르세요. 자동으로 확인하거나 설치하지 않습니다.
+2. 새 정식 버전이 있으면 **APK 다운로드**를 누르세요. 앱이 파일 크기, SHA-256, 패키지명, 버전, 서명 인증서를 확인합니다.
+3. 촬영 기록과 파일 작업을 마친 뒤 **업데이트 설치**를 누르세요. Android가 요청하면 GPX Capture에 이 출처의 앱 설치를 허용하고 돌아와 **업데이트 설치**를 다시 누르세요.
+4. Android 설치 화면에서 업데이트를 확인하세요. 설치 후에는 출처 허용을 다시 끌 수 있습니다.
 
 ## 첫 촬영부터 사진 위치 매칭까지
 
@@ -69,7 +77,7 @@ GPX Capture는 수동 재개 시 또는 모드별 기준보다 긴 공백이 생
 
 ## 위치정보와 파일 관리
 
-위치 기록과 GPX 생성은 인터넷 연결 없이 사용할 수 있습니다. 앱은 기록을 휴대전화 내부에 저장하며 자체 서버에 업로드하지 않습니다. GPX 파일에는 이동 경로와 시각이 들어 있으므로 저장 위치와 공유 대상을 확인하세요. 외부 앱으로 전달한 파일은 해당 앱에서 관리합니다.
+위치 기록과 GPX 생성은 인터넷 연결 없이 사용할 수 있습니다. 업데이트 확인과 다운로드를 직접 요청할 때만 GitHub에 연결하며 위치와 촬영 기록은 보내지 않습니다. 앱은 기록을 휴대전화 내부에 저장하며 자체 서버에 업로드하지 않습니다. GPX 파일에는 이동 경로와 시각이 들어 있으므로 저장 위치와 공유 대상을 확인하세요. 외부 앱으로 전달한 파일은 해당 앱에서 관리합니다.
 
 - 출력 형식은 GPX 1.1, UTF-8, WGS84 좌표, UTC 측정 시각입니다.
 - 앱에서 완료한 기록을 영구 삭제하면 해당 원본 좌표와 이력도 삭제됩니다. 별도로 저장한 GPX 파일은 남습니다.
@@ -80,16 +88,16 @@ GPX Capture는 수동 재개 시 또는 모드별 기준보다 긴 공백이 생
 이 저장소는 Android 설치 파일과 사용 안내를 제공합니다. GitHub가 자동 생성하는 **Source code** 압축 파일 대신 **APK**를 설치하세요.
 
 <details>
-<summary>v1.0.1 파일 정보와 무결성 확인</summary>
+<summary>v1.1.0 파일 정보와 무결성 확인</summary>
 
-- 앱 ID `com.woobin.gpxcapture` · 버전 코드 `2`
-- APK SHA-256 `ea93822903631a2e2a0d738dd80891cd179db683bd6de0da9066f8b492a40ca7`
+- 앱 ID `com.woobin.gpxcapture` · 버전 코드 `3`
+- APK SHA-256 `19fecf6eb0d618b1ac590088ad7f10d85b284c07e1392d25ca64bba61c5132c1`
 - 서명 인증서 SHA-256 `7ce903e78d7bf0ba8a653c579948e87f28f92da0ecf25477bf9c14651c86cc68`
 
-Windows에서는 다운로드 폴더에서 다음 명령을 실행한 뒤 결과를 위 APK SHA-256 또는 [체크섬 파일](https://github.com/woobinww/GPXCapture-Releases/releases/download/v1.0.1/GPXCapture-1.0.1-2.apk.sha256)과 비교하세요.
+Windows에서는 다운로드 폴더에서 다음 명령을 실행한 뒤 결과를 위 APK SHA-256 또는 [체크섬 파일](https://github.com/woobinww/GPXCapture-Releases/releases/download/v1.1.0/GPXCapture-1.1.0-3.apk.sha256)과 비교하세요.
 
 ```powershell
-Get-FileHash .\GPXCapture-1.0.1-2.apk -Algorithm SHA256
+Get-FileHash .\GPXCapture-1.1.0-3.apk -Algorithm SHA256
 ```
 
 </details>
