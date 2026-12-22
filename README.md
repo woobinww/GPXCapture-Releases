@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/woobinww/GPXCapture-Releases/releases/download/v1.1.2/GPXCapture-1.1.2-5.apk">Android용 APK 다운로드 · v1.1.2</a></strong>
-  &nbsp; · &nbsp; <a href="https://github.com/woobinww/GPXCapture-Releases/releases/tag/v1.1.2">변경 사항과 체크섬</a>
+  <strong><a href="https://github.com/woobinww/GPXCapture-Releases/releases/download/v1.2.0/GPXCapture-1.2.0-6.apk">Android용 APK 다운로드 · v1.2.0</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/woobinww/GPXCapture-Releases/releases/tag/v1.2.0">변경 사항과 체크섬</a>
 </p>
 
 <p align="center">Android 9 이상 · Google Play 서비스 필요 · 로그인 없이 사용</p>
@@ -26,7 +26,7 @@
 
 ## 설치하기
 
-1. 휴대전화에서 위 **APK 다운로드**를 누르세요. 릴리스의 Assets에서 직접 찾을 때는 `GPXCapture-1.1.2-5.apk`를 선택하세요.
+1. 휴대전화에서 위 **APK 다운로드**를 누르세요. 릴리스의 Assets에서 직접 찾을 때는 `GPXCapture-1.2.0-6.apk`를 선택하세요.
 2. 다운로드한 APK를 열고 설치하세요. 기기에서 설치 권한을 요청하면 사용하는 브라우저나 파일 관리자의 설정을 확인하세요.
 3. 앱을 열고 **기록 시작**을 누르세요. 권한 요청이 나타나면 **정확한 위치**를 **앱 사용 중에만 허용**하세요. 알림을 허용하면 화면이 꺼진 동안에도 알림창에서 기록 상태를 확인할 수 있습니다.
 
@@ -40,6 +40,23 @@
 2. 새 정식 버전이 있으면 **APK 다운로드**를 누르세요. 앱이 파일 크기, SHA-256, 패키지명, 버전, 서명 인증서를 확인합니다.
 3. 촬영 기록과 파일 작업을 마친 뒤 **업데이트 설치**를 누르세요. Android가 요청하면 GPX Capture에 이 출처의 앱 설치를 허용하고 돌아와 **업데이트 설치**를 다시 누르세요.
 4. Android 설치 화면에서 업데이트를 확인하세요. 설치 후에는 출처 허용을 다시 끌 수 있습니다.
+
+## 홈 화면 위젯으로 기록하기
+
+**1.2.0부터** 홈 화면에서 바로 기록을 시작할 수 있습니다. 처음에는 앱을 열어 정확한 위치 권한을 허용하고 휴대전화의 위치 기능을 켜세요.
+
+갤럭시에서는 GPX Capture 아이콘을 길게 누르고 **위젯 → 원하는 크기 → 추가**를 선택하세요. 다른 홈 화면에서는 빈 곳을 길게 누르고 위젯 목록에서 GPX Capture를 찾으세요.
+
+| 위젯 | 표시 정보 | 조작 |
+| --- | --- | --- |
+| 2×1 기록 | 기록 상태와 경과 시간 | ▶ 시작·재개, Ⅱ 일시정지 |
+| 4×1 기록과 모드 | 기록 상태, 경과 시간, 기록 모드와 요청 간격 | ▶ 시작·재개, Ⅱ 일시정지 |
+
+두 위젯을 함께 두면 같은 기록을 제어합니다. 2×1에서 시작한 뒤 4×1에서 일시정지해도 됩니다. 일시정지 중에는 위치 수집이 멈추고 경과 시간에는 대기·일시정지 시간이 포함됩니다.
+
+- **기록 종료**는 위젯의 시간 부분을 눌러 앱을 열고 **기록 → 기록 종료 → 종료**를 선택하세요.
+- **위치 확인**이나 **중단됨**이 보이면 앱에서 권한·위치 설정 또는 이전 기록을 확인하세요.
+- **수신 대기**나 **신호 불량**이 계속되면 하늘이 열린 곳으로 이동한 뒤 앱에서 **GPX 가능** 수가 늘어나는지 확인하세요.
 
 ## 홈 화면에서 기록 상태 확인하기
 
@@ -96,16 +113,16 @@ GPX Capture는 수동 재개 시 또는 모드별 기준보다 긴 공백이 생
 이 저장소는 Android 설치 파일과 사용 안내를 제공합니다. GitHub가 자동 생성하는 **Source code** 압축 파일 대신 **APK**를 설치하세요.
 
 <details>
-<summary>v1.1.2 파일 정보와 무결성 확인</summary>
+<summary>v1.2.0 파일 정보와 무결성 확인</summary>
 
-- 앱 ID `com.woobin.gpxcapture` · 버전 코드 `5`
-- APK SHA-256 `49dcf98be61429c531b756af91522f40719471ae2875fcbfa1b23ca667b5cccd`
+- 앱 ID `com.woobin.gpxcapture` · 버전 코드 `6`
+- APK SHA-256 `164ef4c4da98b238277ef4fbfab8a10541ed8846dbe22b024a280be75e641a91`
 - 서명 인증서 SHA-256 `7ce903e78d7bf0ba8a653c579948e87f28f92da0ecf25477bf9c14651c86cc68`
 
-Windows에서는 다운로드 폴더에서 다음 명령을 실행한 뒤 결과를 위 APK SHA-256 또는 [체크섬 파일](https://github.com/woobinww/GPXCapture-Releases/releases/download/v1.1.2/GPXCapture-1.1.2-5.apk.sha256)과 비교하세요.
+Windows에서는 다운로드 폴더에서 다음 명령을 실행한 뒤 결과를 위 APK SHA-256 또는 [체크섬 파일](https://github.com/woobinww/GPXCapture-Releases/releases/download/v1.2.0/GPXCapture-1.2.0-6.apk.sha256)과 비교하세요.
 
 ```powershell
-Get-FileHash .\GPXCapture-1.1.2-5.apk -Algorithm SHA256
+Get-FileHash .\GPXCapture-1.2.0-6.apk -Algorithm SHA256
 ```
 
 </details>
